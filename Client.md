@@ -1,8 +1,8 @@
 ### 客户端
 
 ```ts
-import Pine from 'pine-client'
-import { Middleware } from 'pine-client/lib/common'
+import Pine from '@jackma8ge8/pine-client'
+import { Middleware } from '@jackma8ge8/pine-client/lib/common'
 
 (async () => {
 

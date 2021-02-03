@@ -80,7 +80,7 @@ node index.js
 
 #### 客户端代码
 ```typescript
-import Pine from "pine-client"
+import Pine from "@jackma8ge8/pine-client"
 
 (async () => {
 

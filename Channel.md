@@ -2,7 +2,7 @@
 
 #### Js监听服务端推送事件
 ```typescript
-const Pine = require("pine-client").default
+const Pine = require("@jackma8ge8/pine-client").default
 
 pine.on('connector.onMsg', (data) => { // 监听connector服务的onMsg事件
     console.warn('onMsg', data)

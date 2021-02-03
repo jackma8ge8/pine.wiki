@@ -2,7 +2,7 @@
 
 ```bash
 # 添加repo
-helm repo add myrepo https://yaohao9.github.com/helm-chart
+helm repo add myrepo https://jackma8ge8.github.com/helm-chart
 # 拉取chart
 helm pull myrepo/pine
 # install 或者解压后修改再install
